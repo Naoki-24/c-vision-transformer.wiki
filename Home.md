@@ -1,4 +1,6 @@
-# Figure of ViT based on google-research/vision-transformer repo.
+# Figure of ViT
+
+based on google-research/vision-transformer repo.
 
 expecting MNIST2014 dataset as input.
 
